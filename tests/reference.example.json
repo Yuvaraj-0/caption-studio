@@ -1,0 +1,12 @@
+{
+  "verified": false,
+  "checksum": "replace with media SHA-256",
+  "speaker_id": "held-out-01",
+  "category": "Tamil with English switches",
+  "protected": ["4K"],
+  "words": [
+    {"word": "இன்னைக்கு", "start": 0.11, "end": 0.42},
+    {"word": "நாம", "start": 0.44, "end": 0.73},
+    {"word": "4K", "start": 0.75, "end": 1.05}
+  ]
+}

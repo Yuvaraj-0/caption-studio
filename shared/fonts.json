@@ -1,0 +1,524 @@
+[
+  {
+    "family": "Montserrat",
+    "weight": 800,
+    "file": "montserrat-latin-800-normal.woff2",
+    "source": "@fontsource/montserrat@5.3.1"
+  },
+  {
+    "family": "Montserrat",
+    "weight": 900,
+    "file": "montserrat-latin-900-normal.woff2",
+    "source": "@fontsource/montserrat@5.3.1"
+  },
+  {
+    "family": "Luckiest Guy",
+    "weight": 400,
+    "file": "luckiest-guy-latin-400-normal.woff2",
+    "source": "@fontsource/luckiest-guy@5.3.1"
+  },
+  {
+    "family": "Poppins",
+    "weight": 700,
+    "file": "poppins-latin-700-normal.woff2",
+    "source": "@fontsource/poppins@5.3.1"
+  },
+  {
+    "family": "Inter",
+    "weight": 400,
+    "file": "inter-latin-400-normal.woff2",
+    "source": "@fontsource/inter@5.3.2"
+  },
+  {
+    "family": "Inter",
+    "weight": 700,
+    "file": "inter-latin-700-normal.woff2",
+    "source": "@fontsource/inter@5.3.2"
+  },
+  {
+    "family": "Space Mono",
+    "weight": 700,
+    "file": "space-mono-latin-700-normal.woff2",
+    "source": "@fontsource/space-mono@5.3.1"
+  },
+  {
+    "family": "Bebas Neue",
+    "weight": 400,
+    "file": "bebas-neue-latin-400-normal.woff2",
+    "source": "@fontsource/bebas-neue@5.3.1"
+  },
+  {
+    "family": "Anton",
+    "weight": 400,
+    "file": "anton-latin-400-normal.woff2",
+    "source": "@fontsource/anton@5.3.1"
+  },
+  {
+    "family": "Noto Sans Tamil",
+    "weight": 400,
+    "file": "noto-sans-tamil-tamil-400-normal.woff2",
+    "source": "@fontsource/noto-sans-tamil@5.3.1"
+  },
+  {
+    "family": "Noto Sans Tamil",
+    "weight": 700,
+    "file": "noto-sans-tamil-tamil-700-normal.woff2",
+    "source": "@fontsource/noto-sans-tamil@5.3.1"
+  },
+  {
+    "family": "Noto Sans Tamil",
+    "weight": 900,
+    "file": "noto-sans-tamil-tamil-900-normal.woff2",
+    "source": "@fontsource/noto-sans-tamil@5.3.1"
+  },
+  {
+    "family": "Baloo Thambi 2",
+    "weight": 400,
+    "file": "baloo-thambi-2-tamil-400-normal.woff2",
+    "source": "@fontsource/baloo-thambi-2@5.3.1"
+  },
+  {
+    "family": "Baloo Thambi 2",
+    "weight": 400,
+    "file": "baloo-thambi-2-latin-400-normal.woff2",
+    "source": "@fontsource/baloo-thambi-2@5.3.1"
+  },
+  {
+    "family": "Baloo Thambi 2",
+    "weight": 700,
+    "file": "baloo-thambi-2-tamil-700-normal.woff2",
+    "source": "@fontsource/baloo-thambi-2@5.3.1"
+  },
+  {
+    "family": "Baloo Thambi 2",
+    "weight": 700,
+    "file": "baloo-thambi-2-latin-700-normal.woff2",
+    "source": "@fontsource/baloo-thambi-2@5.3.1"
+  },
+  {
+    "family": "Baloo Thambi 2",
+    "weight": 800,
+    "file": "baloo-thambi-2-tamil-800-normal.woff2",
+    "source": "@fontsource/baloo-thambi-2@5.3.1"
+  },
+  {
+    "family": "Baloo Thambi 2",
+    "weight": 800,
+    "file": "baloo-thambi-2-latin-800-normal.woff2",
+    "source": "@fontsource/baloo-thambi-2@5.3.1"
+  },
+  {
+    "family": "Barlow Condensed",
+    "weight": 400,
+    "file": "barlow-condensed-latin-400-normal.woff2",
+    "source": "@fontsource/barlow-condensed@5.3.1"
+  },
+  {
+    "family": "Barlow Condensed",
+    "weight": 700,
+    "file": "barlow-condensed-latin-700-normal.woff2",
+    "source": "@fontsource/barlow-condensed@5.3.1"
+  },
+  {
+    "family": "Barlow Condensed",
+    "weight": 900,
+    "file": "barlow-condensed-latin-900-normal.woff2",
+    "source": "@fontsource/barlow-condensed@5.3.1"
+  },
+  {
+    "family": "Catamaran",
+    "weight": 400,
+    "file": "catamaran-tamil-400-normal.woff2",
+    "source": "@fontsource/catamaran@5.3.1"
+  },
+  {
+    "family": "Catamaran",
+    "weight": 400,
+    "file": "catamaran-latin-400-normal.woff2",
+    "source": "@fontsource/catamaran@5.3.1"
+  },
+  {
+    "family": "Catamaran",
+    "weight": 700,
+    "file": "catamaran-tamil-700-normal.woff2",
+    "source": "@fontsource/catamaran@5.3.1"
+  },
+  {
+    "family": "Catamaran",
+    "weight": 700,
+    "file": "catamaran-latin-700-normal.woff2",
+    "source": "@fontsource/catamaran@5.3.1"
+  },
+  {
+    "family": "Catamaran",
+    "weight": 900,
+    "file": "catamaran-tamil-900-normal.woff2",
+    "source": "@fontsource/catamaran@5.3.1"
+  },
+  {
+    "family": "Catamaran",
+    "weight": 900,
+    "file": "catamaran-latin-900-normal.woff2",
+    "source": "@fontsource/catamaran@5.3.1"
+  },
+  {
+    "family": "Dancing Script",
+    "weight": 400,
+    "file": "dancing-script-latin-400-normal.woff2",
+    "source": "@fontsource/dancing-script@5.3.1"
+  },
+  {
+    "family": "Dancing Script",
+    "weight": 700,
+    "file": "dancing-script-latin-700-normal.woff2",
+    "source": "@fontsource/dancing-script@5.3.1"
+  },
+  {
+    "family": "Hind Madurai",
+    "weight": 400,
+    "file": "hind-madurai-tamil-400-normal.woff2",
+    "source": "@fontsource/hind-madurai@5.3.1"
+  },
+  {
+    "family": "Hind Madurai",
+    "weight": 400,
+    "file": "hind-madurai-latin-400-normal.woff2",
+    "source": "@fontsource/hind-madurai@5.3.1"
+  },
+  {
+    "family": "Hind Madurai",
+    "weight": 700,
+    "file": "hind-madurai-tamil-700-normal.woff2",
+    "source": "@fontsource/hind-madurai@5.3.1"
+  },
+  {
+    "family": "Hind Madurai",
+    "weight": 700,
+    "file": "hind-madurai-latin-700-normal.woff2",
+    "source": "@fontsource/hind-madurai@5.3.1"
+  },
+  {
+    "family": "Kavivanar",
+    "weight": 400,
+    "file": "kavivanar-tamil-400-normal.woff2",
+    "source": "@fontsource/kavivanar@5.3.1"
+  },
+  {
+    "family": "Kavivanar",
+    "weight": 400,
+    "file": "kavivanar-latin-400-normal.woff2",
+    "source": "@fontsource/kavivanar@5.3.1"
+  },
+  {
+    "family": "Mukta Malar",
+    "weight": 400,
+    "file": "mukta-malar-tamil-400-normal.woff2",
+    "source": "@fontsource/mukta-malar@5.3.1"
+  },
+  {
+    "family": "Mukta Malar",
+    "weight": 400,
+    "file": "mukta-malar-latin-400-normal.woff2",
+    "source": "@fontsource/mukta-malar@5.3.1"
+  },
+  {
+    "family": "Mukta Malar",
+    "weight": 700,
+    "file": "mukta-malar-tamil-700-normal.woff2",
+    "source": "@fontsource/mukta-malar@5.3.1"
+  },
+  {
+    "family": "Mukta Malar",
+    "weight": 700,
+    "file": "mukta-malar-latin-700-normal.woff2",
+    "source": "@fontsource/mukta-malar@5.3.1"
+  },
+  {
+    "family": "Mukta Malar",
+    "weight": 800,
+    "file": "mukta-malar-tamil-800-normal.woff2",
+    "source": "@fontsource/mukta-malar@5.3.1"
+  },
+  {
+    "family": "Mukta Malar",
+    "weight": 800,
+    "file": "mukta-malar-latin-800-normal.woff2",
+    "source": "@fontsource/mukta-malar@5.3.1"
+  },
+  {
+    "family": "Noto Serif Tamil",
+    "weight": 400,
+    "file": "noto-serif-tamil-tamil-400-normal.woff2",
+    "source": "@fontsource/noto-serif-tamil@5.3.1"
+  },
+  {
+    "family": "Noto Serif Tamil",
+    "weight": 400,
+    "file": "noto-serif-tamil-latin-400-normal.woff2",
+    "source": "@fontsource/noto-serif-tamil@5.3.1"
+  },
+  {
+    "family": "Noto Serif Tamil",
+    "weight": 700,
+    "file": "noto-serif-tamil-tamil-700-normal.woff2",
+    "source": "@fontsource/noto-serif-tamil@5.3.1"
+  },
+  {
+    "family": "Noto Serif Tamil",
+    "weight": 700,
+    "file": "noto-serif-tamil-latin-700-normal.woff2",
+    "source": "@fontsource/noto-serif-tamil@5.3.1"
+  },
+  {
+    "family": "Noto Serif Tamil",
+    "weight": 900,
+    "file": "noto-serif-tamil-tamil-900-normal.woff2",
+    "source": "@fontsource/noto-serif-tamil@5.3.1"
+  },
+  {
+    "family": "Noto Serif Tamil",
+    "weight": 900,
+    "file": "noto-serif-tamil-latin-900-normal.woff2",
+    "source": "@fontsource/noto-serif-tamil@5.3.1"
+  },
+  {
+    "family": "Oswald",
+    "weight": 400,
+    "file": "oswald-latin-400-normal.woff2",
+    "source": "@fontsource/oswald@5.3.1"
+  },
+  {
+    "family": "Oswald",
+    "weight": 700,
+    "file": "oswald-latin-700-normal.woff2",
+    "source": "@fontsource/oswald@5.3.1"
+  },
+  {
+    "family": "Outfit",
+    "weight": 400,
+    "file": "outfit-latin-400-normal.woff2",
+    "source": "@fontsource/outfit@5.3.1"
+  },
+  {
+    "family": "Outfit",
+    "weight": 700,
+    "file": "outfit-latin-700-normal.woff2",
+    "source": "@fontsource/outfit@5.3.1"
+  },
+  {
+    "family": "Outfit",
+    "weight": 900,
+    "file": "outfit-latin-900-normal.woff2",
+    "source": "@fontsource/outfit@5.3.1"
+  },
+  {
+    "family": "Playfair Display",
+    "weight": 400,
+    "file": "playfair-display-latin-400-normal.woff2",
+    "source": "@fontsource/playfair-display@5.3.1"
+  },
+  {
+    "family": "Playfair Display",
+    "weight": 700,
+    "file": "playfair-display-latin-700-normal.woff2",
+    "source": "@fontsource/playfair-display@5.3.1"
+  },
+  {
+    "family": "Playfair Display",
+    "weight": 900,
+    "file": "playfair-display-latin-900-normal.woff2",
+    "source": "@fontsource/playfair-display@5.3.1"
+  },
+  {
+    "family": "Space Grotesk",
+    "weight": 400,
+    "file": "space-grotesk-latin-400-normal.woff2",
+    "source": "@fontsource/space-grotesk@5.3.1"
+  },
+  {
+    "family": "Space Grotesk",
+    "weight": 700,
+    "file": "space-grotesk-latin-700-normal.woff2",
+    "source": "@fontsource/space-grotesk@5.3.1"
+  },
+  {
+    "family": "Inter",
+    "weight": 300,
+    "file": "inter-latin-300-normal.woff2",
+    "source": "@fontsource/inter@5.3.2"
+  },
+  {
+    "family": "Inter",
+    "weight": 500,
+    "file": "inter-latin-500-normal.woff2",
+    "source": "@fontsource/inter@5.3.2"
+  },
+  {
+    "family": "Inter",
+    "weight": 600,
+    "file": "inter-latin-600-normal.woff2",
+    "source": "@fontsource/inter@5.3.2"
+  },
+  {
+    "family": "Inter",
+    "weight": 800,
+    "file": "inter-latin-800-normal.woff2",
+    "source": "@fontsource/inter@5.3.2"
+  },
+  {
+    "family": "Inter",
+    "weight": 900,
+    "file": "inter-latin-900-normal.woff2",
+    "source": "@fontsource/inter@5.3.2"
+  },
+  {
+    "family": "Montserrat",
+    "weight": 300,
+    "file": "montserrat-latin-300-normal.woff2",
+    "source": "@fontsource/montserrat@5.3.1"
+  },
+  {
+    "family": "Montserrat",
+    "weight": 400,
+    "file": "montserrat-latin-400-normal.woff2",
+    "source": "@fontsource/montserrat@5.3.1"
+  },
+  {
+    "family": "Montserrat",
+    "weight": 500,
+    "file": "montserrat-latin-500-normal.woff2",
+    "source": "@fontsource/montserrat@5.3.1"
+  },
+  {
+    "family": "Montserrat",
+    "weight": 600,
+    "file": "montserrat-latin-600-normal.woff2",
+    "source": "@fontsource/montserrat@5.3.1"
+  },
+  {
+    "family": "Montserrat",
+    "weight": 700,
+    "file": "montserrat-latin-700-normal.woff2",
+    "source": "@fontsource/montserrat@5.3.1"
+  },
+  {
+    "family": "Noto Sans Tamil",
+    "weight": 300,
+    "file": "noto-sans-tamil-tamil-300-normal.woff2",
+    "source": "@fontsource/noto-sans-tamil@5.3.1"
+  },
+  {
+    "family": "Noto Sans Tamil",
+    "weight": 500,
+    "file": "noto-sans-tamil-tamil-500-normal.woff2",
+    "source": "@fontsource/noto-sans-tamil@5.3.1"
+  },
+  {
+    "family": "Noto Sans Tamil",
+    "weight": 600,
+    "file": "noto-sans-tamil-tamil-600-normal.woff2",
+    "source": "@fontsource/noto-sans-tamil@5.3.1"
+  },
+  {
+    "family": "Noto Sans Tamil",
+    "weight": 800,
+    "file": "noto-sans-tamil-tamil-800-normal.woff2",
+    "source": "@fontsource/noto-sans-tamil@5.3.1"
+  },
+  {
+    "family": "Noto Serif Tamil",
+    "weight": 600,
+    "file": "noto-serif-tamil-tamil-600-normal.woff2",
+    "source": "@fontsource/noto-serif-tamil@5.3.1"
+  },
+  {
+    "family": "Noto Serif Tamil",
+    "weight": 600,
+    "file": "noto-serif-tamil-latin-600-normal.woff2",
+    "source": "@fontsource/noto-serif-tamil@5.3.1"
+  },
+  {
+    "family": "Poppins",
+    "weight": 300,
+    "file": "poppins-latin-300-normal.woff2",
+    "source": "@fontsource/poppins@5.3.1"
+  },
+  {
+    "family": "Poppins",
+    "weight": 400,
+    "file": "poppins-latin-400-normal.woff2",
+    "source": "@fontsource/poppins@5.3.1"
+  },
+  {
+    "family": "Poppins",
+    "weight": 500,
+    "file": "poppins-latin-500-normal.woff2",
+    "source": "@fontsource/poppins@5.3.1"
+  },
+  {
+    "family": "Poppins",
+    "weight": 600,
+    "file": "poppins-latin-600-normal.woff2",
+    "source": "@fontsource/poppins@5.3.1"
+  },
+  {
+    "family": "Poppins",
+    "weight": 800,
+    "file": "poppins-latin-800-normal.woff2",
+    "source": "@fontsource/poppins@5.3.1"
+  },
+  {
+    "family": "Poppins",
+    "weight": 900,
+    "file": "poppins-latin-900-normal.woff2",
+    "source": "@fontsource/poppins@5.3.1"
+  },
+  {
+    "family": "Space Mono",
+    "weight": 400,
+    "file": "space-mono-latin-400-normal.woff2",
+    "source": "@fontsource/space-mono@5.3.1"
+  },
+  {
+    "family": "Noto Sans Tamil",
+    "weight": 400,
+    "file": "noto-sans-tamil-latin-400-normal.woff2",
+    "source": "@fontsource/noto-sans-tamil@5.3.1"
+  },
+  {
+    "family": "Noto Sans Tamil",
+    "weight": 700,
+    "file": "noto-sans-tamil-latin-700-normal.woff2",
+    "source": "@fontsource/noto-sans-tamil@5.3.1"
+  },
+  {
+    "family": "Noto Sans Tamil",
+    "weight": 900,
+    "file": "noto-sans-tamil-latin-900-normal.woff2",
+    "source": "@fontsource/noto-sans-tamil@5.3.1"
+  },
+  {
+    "family": "Noto Sans Tamil",
+    "weight": 300,
+    "file": "noto-sans-tamil-latin-300-normal.woff2",
+    "source": "@fontsource/noto-sans-tamil@5.3.1"
+  },
+  {
+    "family": "Noto Sans Tamil",
+    "weight": 500,
+    "file": "noto-sans-tamil-latin-500-normal.woff2",
+    "source": "@fontsource/noto-sans-tamil@5.3.1"
+  },
+  {
+    "family": "Noto Sans Tamil",
+    "weight": 600,
+    "file": "noto-sans-tamil-latin-600-normal.woff2",
+    "source": "@fontsource/noto-sans-tamil@5.3.1"
+  },
+  {
+    "family": "Noto Sans Tamil",
+    "weight": 800,
+    "file": "noto-sans-tamil-latin-800-normal.woff2",
+    "source": "@fontsource/noto-sans-tamil@5.3.1"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "source": { "label": "Original", "hint": "Keep source frame" },
+  "9:16": { "label": "Vertical", "hint": "Reels, Shorts, TikTok" },
+  "4:5": { "label": "Portrait", "hint": "Instagram feed" },
+  "1:1": { "label": "Square", "hint": "LinkedIn, feed" },
+  "16:9": { "label": "Landscape", "hint": "YouTube, widescreen" }
+}

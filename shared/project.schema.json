@@ -1,0 +1,528 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CaptionProjectV2",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "project_id",
+    "project_name",
+    "created_at",
+    "updated_at",
+    "media",
+    "transcription",
+    "caption_settings",
+    "revision",
+    "tracks",
+    "styles",
+    "source_track",
+    "original",
+    "analysis",
+    "glossary"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "2.0"
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "project_name": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "media": {
+      "type": "object",
+      "required": [
+        "path",
+        "width",
+        "height",
+        "fps",
+        "duration"
+      ],
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "fps": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "duration": {
+          "type": "number",
+          "minimum": 0
+        },
+        "checksum": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "transcription": {
+      "type": "object",
+      "required": [
+        "model",
+        "language",
+        "segments",
+        "words"
+      ],
+      "properties": {
+        "model": {
+          "type": "string"
+        },
+        "language": {
+          "type": "string"
+        },
+        "segments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "start",
+              "end",
+              "text",
+              "tanglish_text"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "start": {
+                "type": "number"
+              },
+              "end": {
+                "type": "number"
+              },
+              "text": {
+                "type": "string"
+              },
+              "tanglish_text": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "words": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "segment_id",
+              "word",
+              "tanglish",
+              "start",
+              "end"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "segment_id": {
+                "type": "string"
+              },
+              "word": {
+                "type": "string"
+              },
+              "tanglish": {
+                "type": "string"
+              },
+              "start": {
+                "type": "number"
+              },
+              "end": {
+                "type": "number"
+              }
+            }
+          }
+        }
+      }
+    },
+    "caption_settings": {
+      "type": "object",
+      "required": [
+        "preset",
+        "language_mode"
+      ],
+      "properties": {
+        "preset": {
+          "type": "string",
+          "enum": [
+            "ion_rail",
+            "prism_edge",
+            "glass_orbit",
+            "vector_lock",
+            "aurora_sweep",
+            "neon_relay",
+            "carbon_grid",
+            "halo_focus",
+            "signal_steps",
+            "eclipse",
+            "ivory_cinema",
+            "gold_leaf",
+            "editorial_margin",
+            "museum_label",
+            "noir_ribbon",
+            "pearl_fade",
+            "monogram",
+            "velvet",
+            "gallery_split",
+            "silver_screen",
+            "peach_marker",
+            "lavender_lift",
+            "matcha_notes",
+            "coral_cutout",
+            "blue_porcelain",
+            "sunlit_type",
+            "polaroid_stack",
+            "bubble_beat",
+            "ocean_ink",
+            "rose_bookmark",
+            "hormozi",
+            "mrbeast",
+            "karaoke",
+            "clean_minimal",
+            "highlight_box",
+            "hormozi_pop",
+            "beast_bounce",
+            "karaoke_glow",
+            "box_highlight",
+            "typewriter_reveal",
+            "slide_up_mask",
+            "neon_sign",
+            "minimal_fade",
+            "gradient_pop",
+            "shake_glitch"
+          ]
+        },
+        "language_mode": {
+          "type": "string",
+          "enum": [
+            "tamil",
+            "tanglish",
+            "english"
+          ]
+        },
+        "font": {
+          "type": "string"
+        },
+        "font_size": {
+          "type": "integer"
+        },
+        "base_color": {
+          "type": "string"
+        },
+        "highlight_color": {
+          "type": "string"
+        },
+        "margin_pct": {
+          "type": "number",
+          "minimum": 0.02,
+          "maximum": 0.8
+        },
+        "autoEmoji": {
+          "type": "boolean"
+        },
+        "autoEmphasis": {
+          "type": "boolean"
+        },
+        "activeColor": {
+          "type": "boolean"
+        },
+        "caps": {
+          "type": "boolean"
+        },
+        "reduceMotion": {
+          "type": "boolean"
+        },
+        "entrance": {
+          "enum": [
+            "preset",
+            "pop",
+            "fade",
+            "rise",
+            "bounce"
+          ]
+        },
+        "emojiMotion": {
+          "enum": [
+            "pop",
+            "still",
+            "swing",
+            "float"
+          ]
+        },
+        "emojiPosition": {
+          "enum": [
+            "above",
+            "below"
+          ]
+        },
+        "emojiScale": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2
+        },
+        "pageWords": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 8
+        }
+      }
+    },
+    "custom_presets": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "export_settings": {
+      "type": "object",
+      "properties": {
+        "ratio": {
+          "enum": [
+            "source",
+            "9:16",
+            "4:5",
+            "1:1",
+            "16:9"
+          ]
+        },
+        "fit": {
+          "enum": [
+            "contain",
+            "cover"
+          ]
+        },
+        "resolution": {
+          "enum": [
+            0,
+            720,
+            1080
+          ]
+        },
+        "fps": {
+          "enum": [
+            0,
+            24,
+            25,
+            30,
+            60
+          ]
+        },
+        "focusX": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "focusY": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "background": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        }
+      }
+    },
+    "style_overrides": {
+      "type": "object",
+      "properties": {
+        "per_segment": {
+          "type": "object"
+        },
+        "per_word": {
+          "type": "object"
+        }
+      }
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "original": {
+      "$ref": "#/properties/transcription"
+    },
+    "glossary": {
+      "type": "object"
+    },
+    "source_track": {
+      "enum": [
+        "tamil",
+        "tanglish",
+        "english"
+      ]
+    },
+    "analysis": {
+      "type": "object"
+    },
+    "tracks": {
+      "type": "object",
+      "required": [
+        "tamil",
+        "tanglish",
+        "english"
+      ],
+      "properties": {
+        "tamil": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/cue"
+          }
+        },
+        "tanglish": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/cue"
+          }
+        },
+        "english": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/cue"
+          }
+        }
+      }
+    },
+    "styles": {
+      "type": "object",
+      "required": [
+        "tamil",
+        "tanglish",
+        "english"
+      ],
+      "properties": {
+        "tamil": {
+          "$ref": "#/properties/caption_settings"
+        },
+        "tanglish": {
+          "$ref": "#/properties/caption_settings"
+        },
+        "english": {
+          "$ref": "#/properties/caption_settings"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "cue": {
+      "type": "object",
+      "properties": {
+        "start": {
+          "type": "number",
+          "minimum": 0
+        },
+        "end": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "id": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "locked": {
+          "type": "boolean"
+        },
+        "review": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "style": {
+          "type": "object"
+        },
+        "wordStyles": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "offsetX": { "type": "number", "minimum": -16384, "maximum": 16384 },
+              "offsetY": { "type": "number", "minimum": -16384, "maximum": 16384 }
+            }
+          }
+        },
+        "tokens": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "start",
+              "end",
+              "id",
+              "text"
+            ],
+            "properties": {
+              "start": {
+                "type": "number",
+                "minimum": 0
+              },
+              "end": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "id": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "timing": {
+          "enum": [
+            "provider",
+            "aligned",
+            "phrase-only",
+            "estimated",
+            "manual"
+          ]
+        },
+        "emoji": {
+          "type": "string",
+          "maxLength": 16
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "id",
+        "text",
+        "refs",
+        "locked",
+        "review",
+        "style",
+        "tokens",
+        "timing"
+      ]
+    }
+  }
+}

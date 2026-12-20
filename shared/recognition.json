@@ -1,0 +1,6 @@
+{
+  "mixed": { "label": "Tanglish · Tamil + English", "engine": "kili", "track": "tanglish" },
+  "ta": { "label": "Tamil", "engine": "kili", "track": "tamil" },
+  "en": { "label": "English", "engine": "parakeet", "track": "english" },
+  "auto": { "label": "Detect automatically", "engine": "fast", "track": null }
+}
